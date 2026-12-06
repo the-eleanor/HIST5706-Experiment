@@ -1,4 +1,8 @@
 ## Scope and Methodology
+
+<img alt="Mount_Everest_scene" src="https://github.com/user-attachments/assets/341904ed-2ac2-4ff4-a377-6cb630d946f1" />
+<sup><sub>Image from Wikimedia Commons</sub></sup>
+
 This project seeks to visualize mountaineer George Mallory's global travels on a map by using data from Magdalene College's archival collection of his digitized letters and diary entries, which can be found [here](https://magdalene.maxarchiveservices.co.uk/index.php/mallory-george-herbert-leigh). The documents used in this project were restricted to diary entries and letters in which he was the sender, the majority of which were addressed to his wife, Ruth Mallory (née Turner). 
 
 After cleaning and rearranging the data in OpenRefine and researching factors such as the longitude and latitude of each location, [Palladio](https://hdlab.stanford.edu/palladio/) is used to display the locations on a map. Although Palladio does not allow for embedding or exporting interactive maps, screenshots have been included and [here is where you can download all the .csv files](https://github.com/the-eleanor/HIST5706-Experiment/tree/main/csv) used to generate the maps on this page.
