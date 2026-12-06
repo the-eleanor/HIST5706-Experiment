@@ -7,7 +7,9 @@ This project seeks to visualize mountaineer George Mallory's global travels on a
 
 After cleaning and rearranging the data in OpenRefine and researching factors such as the longitude and latitude of each location, [Palladio](https://hdlab.stanford.edu/palladio/) is used to display the locations on a map. Although Palladio does not allow for embedding or exporting interactive maps, screenshots have been included and [here is where you can download all the .csv files](https://github.com/the-eleanor/HIST5706-Experiment/tree/main/csv) used to generate the maps on this page.
 
-The .csv files include data for both place names and dates, allowing either to be viewed when hovering over the nodes on the Palladio map. The column titled Coordinates should automatically be recognised by Palladio as being "Latlong" type. Dates are provided in both the "Listed Dates" and "Formatted Dates" columns, with the former including details like approximation and unclear dates and the latter providing a single YYYY-MM-DD format date. The .csv files also contain a summary of each letter, each letter's ID in Magdalene College's repository, and a direct link to the digitized letter's PDF file.
+The .csv files include data for both place names and dates, allowing either to be viewed when hovering over the nodes on the Palladio map. The column titled Coordinates should automatically be recognised by Palladio as being "Latlong" type. 
+
+Dates are provided in both the "Listed Dates" and "Formatted Dates" columns, with the former including Magdelene College's original (sometimes approximate) listed dates and the latter providing a single YYYY-MM-DD format date. The .csv files also contain a summary of each letter, each letter's ID in Magdalene College's repository, and a direct link to the digitized letter's PDF file.
 
 Some data adjustments and assumptions were required in order to create usable data for Palladio. The full list of changes and assumptions that were made can be found on this page.
 
