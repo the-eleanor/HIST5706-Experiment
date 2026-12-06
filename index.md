@@ -1,8 +1,7 @@
-## Scope and Methodology
-
-<img alt="Mount_Everest_scene" src="https://github.com/user-attachments/assets/341904ed-2ac2-4ff4-a377-6cb630d946f1" />
-
+<img alt="Mount_Everest_scene" src="https://github.com/user-attachments/assets/341904ed-2ac2-4ff4-a377-6cb630d946f1" />\
 *Image from Wikimedia Commons*
+
+## Scope and Methodology
 
 This project seeks to visualize mountaineer George Mallory's global travels on a map by using data from Magdalene College's archival collection of his digitized letters and diary entries, which can be found [here](https://magdalene.maxarchiveservices.co.uk/index.php/mallory-george-herbert-leigh). The documents used in this project were restricted to diary entries and letters in which he was the sender, the majority of which were addressed to his wife, Ruth Mallory (née Turner). 
 
