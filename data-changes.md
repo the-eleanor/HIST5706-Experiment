@@ -44,7 +44,7 @@ The following documents have had their dates adjusted in other ways:
 
 ---
 
-[MCPP/GM/3/1/1921/1](https://magdalene.maxarchiveservices.co.uk/index.php/n-d-april-1921) is the only document that has been excluded from all .csv datasets due to having neither a clear location or specific date that could be attributed to it based on its contents.
+[MCPP/GM/3/1/1921/1](https://magdalene.maxarchiveservices.co.uk/index.php/n-d-april-1921) is the only document written by George Mallory in this collection that has been excluded from all .csv datasets due to having neither a clear location or specific date that could be attributed to it based on its contents.
 
 ---
 [Back to Project Homepage](https://the-eleanor.github.io/HIST5706-Experiment/)
