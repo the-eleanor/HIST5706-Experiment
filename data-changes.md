@@ -1,7 +1,7 @@
 This page describes the adjustments and changes made to data for [this project](https://the-eleanor.github.io/HIST5706-Experiment/) in order to allow for the data's use in programs such as Palladio. Individual documents are identified by their Magdalene College archival reference code, as many have the same title, and links to each item's page on the Magdalene College site have been provided.
 
 ---
-## Changes made to location data:
+### Changes made to location data:
 
 All base camps have been combined into a single Mount Everest location. Specific base camp locations are not always provided with consistency in the Mallory documents’ contents or metadata, and this also avoids the risk of inaccuracy due to current base camp location coordinates potentially being different from those of over a hundred years ago. 
 
@@ -19,7 +19,7 @@ Many locations have been updated to modern, full, or alternative names in order 
 The letter [MCPP/GM/3/1/1914/19](https://magdalene.maxarchiveservices.co.uk/index.php/to-ruth-turner-30th-may-1914-3) was given the location of Oxford, due to a previous letter written the same day being located there and neither contained any mention of Mallory travelling that day.
 
 ---
-## Changes made to temporal data:
+### Changes made to temporal data:
 
 This applies to the “Formatted Dates” column. The “Listed Dates” column consists of what was provided for each letter or diary entry by Magdalene College. 
 
@@ -42,5 +42,5 @@ The following documents have had their dates adjusted in other ways:
 
 [MCPP/GM/3/1/1921/1](https://magdalene.maxarchiveservices.co.uk/index.php/n-d-april-1921) is the only document that has been excluded from all .csv datasets due to having neither a clear location or specific date that could be attributed to it based on its contents.
 
-
+---
 [Back to Project Homepage](https://the-eleanor.github.io/HIST5706-Experiment/)
