@@ -9,7 +9,7 @@ After cleaning and rearranging the data in OpenRefine and researching factors su
 
 The .csv files include data for both place names and dates, allowing either to be viewed when hovering over the nodes on the Palladio map. The column titled Coordinates should automatically be recognised by Palladio as being "Latlong" type. 
 
-Dates are provided in both the "Listed Dates" and "Formatted Dates" columns, with the former including Magdelene College's original (sometimes approximate) listed dates and the latter providing a single YYYY-MM-DD format date. The .csv files also contain a summary of each letter, each letter's ID in Magdalene College's repository, and a direct link to the digitized letter's PDF file.
+Dates are provided in both the "Listed Dates" and "Formatted Dates" columns, with the former including Magdelene College's original (sometimes approximate) listed dates and the latter providing a single YYYY-MM-DD format date. This allows the letters to be sorted by date easily. The .csv files also contain a summary of each letter, each letter's ID in Magdalene College's repository, and a direct link to the digitized letter's PDF file.
 
 Some data adjustments and assumptions were required in order to create usable data for Palladio. The full list of changes and assumptions that were made can be found on [this page.](https://the-eleanor.github.io/HIST5706-Experiment/data-changes)
 
