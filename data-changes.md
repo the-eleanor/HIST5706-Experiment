@@ -1,7 +1,7 @@
 This page describes the adjustments and changes made to data in order to allow for its use in programs such as Palladio.
 
 ---
-# Changes made to location data:
+## Changes made to location data:
 
 All base camps have been combined into a single Mount Everest location. Specific base camp locations are not always provided with consistency in the Mallory documents’ contents or metadata, and this also avoids the risk of inaccuracy due to current base camp location coordinates potentially being different from those of over a hundred years ago. 
 
@@ -19,7 +19,7 @@ Many locations have been updated to modern, full, or alternative names in order 
 The letter MCPP/GM/3/1/1914/19 was given the location of Oxford, due to a previous letter written the same day being located there and neither contained any mention of Mallory travelling that day.
 
 ---
-# Changes made to temporal data:
+## Changes made to temporal data:
 
 This applies to the “Formatted Dates” column. The “Listed Dates” column consists of what was provided for each letter or diary entry. 
 
