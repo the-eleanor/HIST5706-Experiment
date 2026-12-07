@@ -1,4 +1,6 @@
-This page describes the adjustments and changes made to data for [this project](https://the-eleanor.github.io/HIST5706-Experiment/) in order to allow for the data's use in programs such as Palladio. Individual documents are identified by their Magdalene College archival reference code, as many have the same title, and links to each item's page on the Magdalene College site have been provided.
+# Data Changes and Adjustments
+
+This page describes the modifications made to data for [this project](https://the-eleanor.github.io/HIST5706-Experiment/) in order to allow for the data's use in programs such as Palladio. Individual documents are identified by their Magdalene College archival reference code, as many have the same title, and links to each item's page on the Magdalene College site have been provided.
 
 ---
 
