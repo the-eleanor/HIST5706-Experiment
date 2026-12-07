@@ -1,4 +1,4 @@
-This page describes the adjustments and changes made to data in order to allow for its use in programs such as Palladio.
+This page describes the adjustments and changes made to data for [this project](https://the-eleanor.github.io/HIST5706-Experiment/) in order to allow for the data's use in programs such as Palladio. Individual documents are identified by their Magdalene College archival reference code, as many have the same title, and links to each item's page on the Magdalene College site have been provided.
 
 ---
 ## Changes made to location data:
@@ -16,29 +16,31 @@ Many locations have been updated to modern, full, or alternative names in order 
 - Sedongchen becomes Padamchen
 - Newcastle becomes Newcastle-Upon-Tyne
 
-The letter MCPP/GM/3/1/1914/19 was given the location of Oxford, due to a previous letter written the same day being located there and neither contained any mention of Mallory travelling that day.
+The letter [MCPP/GM/3/1/1914/19](https://magdalene.maxarchiveservices.co.uk/index.php/to-ruth-turner-30th-may-1914-3) was given the location of Oxford, due to a previous letter written the same day being located there and neither contained any mention of Mallory travelling that day.
 
 ---
 ## Changes made to temporal data:
 
-This applies to the “Formatted Dates” column. The “Listed Dates” column consists of what was provided for each letter or diary entry. 
+This applies to the “Formatted Dates” column. The “Listed Dates” column consists of what was provided for each letter or diary entry by Magdalene College. 
 
 All documents with dates that span multiple days were consolidated into the last day in the provided list. All documents that included “c.” in their date to denote approximation had this notation removed. 
 
 The following documents have been given a date on the 1st of their given month due to only month and year being provided:
-- MCPP/GM/3/1/1915/1 Letter from George to Ruth Mallory, July 1915 (given date of 1915-07-01)
-- MCPP/GM/3/1/1916/2 Letter from George to Ruth Mallory, January 1916 (given date of 1916-01-01)
-- MCPP/GM/3/1/1916/3 Letter from George to Ruth Mallory, January 1916 (given date of 1916-01-01)
-- MCPP/GM/3/1/1917/43 (given date of 1917-07-01)
-- MCPP/GM/3/1/1917/44 (given date of 1917-07-01)
-- MCPP/GM/3/1/1917/45 (given date of 1917-07-01)
-- MCPP/GM/3/1/1917/46 (given date of 1917-07-01)
+- [MCPP/GM/3/1/1915/1](https://magdalene.maxarchiveservices.co.uk/index.php/x37y-cns7-pda9) *(given date of 1915-07-01)*
+- [MCPP/GM/3/1/1916/2](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-2) *(given date of 1916-01-01)*
+- [MCPP/GM/3/1/1916/3](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-3)  *(given date of 1916-01-01)*
+- [MCPP/GM/3/1/1917/43](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-1917) *(given date of 1917-07-01)*
+- [MCPP/GM/3/1/1917/44](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-1917-2) *(given date of 1917-07-01)*
+- [MCPP/GM/3/1/1917/45](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-1917-3) *(given date of 1917-07-01)*
+- [MCPP/GM/3/1/1917/46](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-1917-4) *(given date of 1917-07-01)*
 
 The following documents have had their dates adjusted in other ways:
-- MCPP/GM/3/1/1915/3 Letter from George to Ruth Mallory, July 1915: given a date of 1915-07-30 because the previous message was on the 29th, the following was on the 31st, and the letter makes mention of Friday. The 29th of July was a Friday in 1915.
-- MCPP/GM/3/1/1922/2: given a date of 1922-03-15 to place it in the middle of the month, so that its date preserved its order with the letters before and after it.
+- [MCPP/GM/3/1/1915/3:](https://magdalene.maxarchiveservices.co.uk/index.php/letter-to-ruth-mallory-thursday-1915) given a date of 1915-07-30 because the previous message was on the 29th, the following was on the 31st, and the letter makes mention of Friday. The 29th of July was a Friday in 1915.
+- [MCPP/GM/3/1/1922/2:](https://magdalene.maxarchiveservices.co.uk/index.php/to-ruth-mallory-n-d-march-1922) given a date of 1922-03-15 to place it in the middle of the month, so that its date preserved its order with the letters before and after it.
 
 ---
 
-MCPP/GM/3/1/1921/1 Letter from George to Ruth Mallory, April 1921 has been excluded from all .csv datasets due to having neither a clear location or specific date that could be attributed to it based on its contents.
+[MCPP/GM/3/1/1921/1](https://magdalene.maxarchiveservices.co.uk/index.php/n-d-april-1921) is the only document that has been excluded from all .csv datasets due to having neither a clear location or specific date that could be attributed to it based on its contents.
 
+
+[Back to Project Homepage](https://the-eleanor.github.io/HIST5706-Experiment/)
