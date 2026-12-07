@@ -26,7 +26,7 @@ This applies to the “Formatted Dates” column. The “Listed Dates” column 
 All documents with dates that span multiple days were consolidated into the last day in the provided list. All documents that included “c.” in their date to denote approximation had this notation removed. 
 
 The following documents have been given a date on the 1st of their given month due to only month and year being provided:
-- [MCPP/GM/3/1/1915/1:](https://magdalene.maxarchiveservices.co.uk/index.php/x37y-cns7-pda9) *(given date of 1915-07-01)*
+- [MCPP/GM/3/1/1915/1:](https://magdalene.maxarchiveservices.co.uk/index.php/x37y-cns7-pda9) given date of 1915-07-01
 - [MCPP/GM/3/1/1916/2:](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-2) given date of 1916-01-01
 - [MCPP/GM/3/1/1916/3:](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-3)  given date of 1916-01-01
 - [MCPP/GM/3/1/1917/43:](https://magdalene.maxarchiveservices.co.uk/index.php/letter-from-george-to-ruth-mallory-1917) given date of 1917-07-01
