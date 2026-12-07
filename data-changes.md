@@ -1,7 +1,3 @@
-layout: page
-title: "Data Changes"
-permalink: /data-changes
-
 This page describes the adjustments and changes made to data in order to allow for its use in programs such as Palladio.
 
 ---
